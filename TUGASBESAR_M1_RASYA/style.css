@@ -1,0 +1,83 @@
+/* CSS sederhana untuk halaman Topik & Bidang Minat */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #C8102E;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #9B0D24;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #C8102E;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #C8102E;
+    color: white;
+}
+
+input, select, textarea {
+    width: 90%;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    width: auto;
+    background-color: #C8102E;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+}
+
+footer {
+    background-color: #C8102E;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
+
+footer a {
+    color: white;
+}
